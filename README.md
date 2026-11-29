@@ -5,8 +5,6 @@
 ---
 
 ## About Me
-
-QA Engineer transitioning into AI Engineering.
 Building production-grade AI applications on AWS to develop hands-on expertise in cloud-native AI development.
 
 **Skills I'm building:** AWS Lambda · Amazon Bedrock · Claude AI · API Gateway · S3 · DynamoDB · Python · Serverless Architecture
