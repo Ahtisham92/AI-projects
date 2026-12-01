@@ -1,0 +1,23 @@
+# LinkedIn posts — keep local, never push to GitHub
+linkedin_post.md
+**/linkedin_post.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# AWS
+*.zip
+.aws/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

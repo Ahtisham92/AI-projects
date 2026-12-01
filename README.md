@@ -5,9 +5,11 @@
 ---
 
 ## About Me
+
+QA Engineer transitioning into AI Engineering.
 Building production-grade AI applications on AWS to develop hands-on expertise in cloud-native AI development.
 
-**Skills I'm building:** AWS Lambda · Amazon Bedrock · Claude AI · API Gateway · S3 · DynamoDB · Python · Serverless Architecture
+**Skills:** AWS Lambda · Amazon Bedrock · Claude AI · API Gateway · S3 · DynamoDB · Python · Serverless Architecture
 
 ---
 
@@ -25,63 +27,13 @@ Building production-grade AI applications on AWS to develop hands-on expertise i
 
 ## Tech Stack
 
-**Cloud Platform:** AWS  
-**AI / LLM:** Amazon Bedrock — Claude (Anthropic)  
-**Language:** Python 3.11  
-**Architecture:** Serverless, Event-driven, REST APIs  
-
-**Services used across projects:**
-
-| Category | Services |
-|----------|---------|
-| Compute | AWS Lambda |
-| API | Amazon API Gateway |
-| AI | Amazon Bedrock (Claude Opus 4.6, Claude Sonnet 4.6) |
-| Storage | Amazon S3 |
-| Database | Amazon DynamoDB |
-| Document AI | Amazon Textract |
-| Email | Amazon SES |
-| Monitoring | Amazon CloudWatch |
-| Security | AWS IAM |
+**Cloud:** AWS · **AI:** Amazon Bedrock (Claude) · **Language:** Python 3.11 · **Architecture:** Serverless
 
 ---
 
-## Project Architecture (Common Pattern)
-
-```
-Client Request
-      ↓
-API Gateway  ←── REST endpoint
-      ↓
-AWS Lambda   ←── Business logic + validation
-      ↓
-Amazon Bedrock (Claude)  ←── AI processing
-      ↓
-S3 / DynamoDB  ←── Storage
-```
-
----
-
-## Repository Structure
-
-```
-ai-projects/
-├── README.md                        ← You are here
-└── aws-bedrock-projects/
-    ├── code-generation/             ✅ Complete
-    ├── resume-screener/             🔄 Coming soon
-    ├── document-processor/          📋 Planned
-    ├── code-reviewer/               📋 Planned
-    └── rag-application/             📋 Planned
-```
-
----
-
-## Connect With Me
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/YOUR_PROFILE)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/YOUR_USERNAME)
-
----
 
 *Building in public — follow along as each project gets added.*
